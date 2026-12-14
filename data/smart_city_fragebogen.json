@@ -97,7 +97,7 @@
             },
             {
               "level": "4",
-              "description": "Vollständige, nutzerfreundliche Plattform mit hoher Datenqualität"
+              "description": "Vollständige, anwendungsfreundliche Plattform mit hoher Datenqualität"
             }
           ],
           "options": [],
@@ -524,24 +524,24 @@
           "number": 17,
           "category": "Verwaltung",
           "category_slug": "verwaltung",
-          "question": "Haben Dezernate oder Abteilungen dedizierte Ansprechpartner für Digitalisierung in der Verwaltung?",
+          "question": "Haben Dezernate oder Abteilungen dedizierte Ansprechpersonen für Digitalisierung in der Verwaltung?",
           "type": "scale",
           "scale_levels": [
             {
               "level": "0",
-              "description": "Keine dedizierten Ansprechpartner"
+              "description": "Keine dedizierten Ansprechpersonen"
             },
             {
               "level": "1",
-              "description": "Einzelne informelle Ansprechpartner"
+              "description": "Einzelne informelle Ansprechpersonen"
             },
             {
               "level": "2",
-              "description": "Teilweise formell benannte Ansprechpartner"
+              "description": "Teilweise formell benannte Ansprechpersonen"
             },
             {
               "level": "3",
-              "description": "Flächendeckend benannte Digitalisierungs-Ansprechpartner"
+              "description": "Flächendeckend benannte Digitalisierungs-Ansprechpersonen"
             },
             {
               "level": "4",
@@ -573,11 +573,11 @@
             },
             {
               "level": "3",
-              "description": "Transparente Kommunikation an alle Mitarbeiter"
+              "description": "Transparente Kommunikation an alle Mitarbeitenden"
             },
             {
               "level": "4",
-              "description": "Aktive Einbindung aller Stakeholder (Mitarbeiter, Bürger, Partner)"
+              "description": "Aktive Einbindung aller Stakeholder (Mitarbeitende, Bevölkerung, Partnerorganisationen)"
             }
           ],
           "options": [],
@@ -989,7 +989,7 @@
             },
             {
               "level": "4",
-              "description": "Vollständig integriert (automatisierte Veröffentlichung, Bürgerbeteiligung)"
+              "description": "Vollständig integriert (automatisierte Veröffentlichung, Öffentlichkeitsbeteiligung)"
             }
           ],
           "options": [],
@@ -1032,7 +1032,7 @@
           "number": 33,
           "category": "Verwaltung",
           "category_slug": "verwaltung",
-          "question": "Werden Datenanalysen zur Verbesserung von Bürgerservices eingesetzt?",
+          "question": "Werden Datenanalysen zur Verbesserung von kommunalen Services eingesetzt?",
           "type": "scale",
           "scale_levels": [
             {
@@ -1096,7 +1096,7 @@
           "number": 35,
           "category": "Verwaltung",
           "category_slug": "verwaltung",
-          "question": "Werden Mitarbeiter aktiv in die Gestaltung der digitalen Transformation einbezogen?",
+          "question": "Werden Mitarbeitende aktiv in die Gestaltung der digitalen Transformation einbezogen?",
           "type": "scale",
           "scale_levels": [
             {
@@ -2000,10 +2000,10 @@
           "type": "multi_choice",
           "scale_levels": [],
           "options": [
-            "Senioren",
+            "Ältere Menschen",
             "Kinder und Jugendliche",
             "Menschen mit Behinderung",
-            "Migranten",
+            "Personen mit Migrationshintergrund",
             "Langzeitarbeitslose",
             "keine Programme"
           ],
@@ -2046,7 +2046,7 @@
           "number": 66,
           "category": "Gesellschaft & Bildung",
           "category_slug": "gesellschaft-bildung",
-          "question": "Gibt es digitale Beteiligungsplattformen für Bürger (z.B. zur Ideenfindung, Abstimmung über Projekte)?",
+          "question": "Gibt es digitale Beteiligungsplattformen für die Bevölkerung (z.B. zur Ideenfindung, Abstimmung über Projekte)?",
           "type": "scale",
           "scale_levels": [
             {
@@ -2063,7 +2063,7 @@
             },
             {
               "level": "3",
-              "description": "Umfassende Plattform(en) für breite Bürgerbeteiligung"
+              "description": "Umfassende Plattform(en) für breite Öffentlichkeitsbeteiligung"
             },
             {
               "level": "4",
@@ -2174,7 +2174,7 @@
           "number": 70,
           "category": "Gesellschaft & Bildung",
           "category_slug": "gesellschaft-bildung",
-          "question": "Gibt es Initiativen zur Förderung digitaler Kompetenzen bei Bürgern und Unternehmen?",
+          "question": "Gibt es Initiativen zur Förderung digitaler Kompetenzen in Bevölkerung und Unternehmen?",
           "type": "scale",
           "scale_levels": [
             {
@@ -2187,7 +2187,7 @@
             },
             {
               "level": "2",
-              "description": "Grundlegende Angebote für ausgewählte Zielgruppen (z.B. Bürgerkurse)"
+              "description": "Grundlegende Angebote für ausgewählte Zielgruppen"
             },
             {
               "level": "3",
@@ -2227,7 +2227,7 @@
             },
             {
               "level": "4",
-              "description": "Vollständig digitalisiertes, nutzerfreundliches und erschlossenes Archiv mit Recherchemöglichkeiten"
+              "description": "Vollständig digitalisiertes, anwendungsfreundliches und erschlossenes Archiv mit Recherchemöglichkeiten"
             }
           ],
           "options": [],
@@ -2270,7 +2270,7 @@
           "number": 73,
           "category": "Gesellschaft & Bildung",
           "category_slug": "gesellschaft-bildung",
-          "question": "Gibt es digitale Integrationsangebote für Migranten?",
+          "question": "Gibt es digitale Integrationsangebote für Personen mit Migrationshintergrund?",
           "type": "scale",
           "scale_levels": [
             {
@@ -2334,7 +2334,7 @@
           "number": 75,
           "category": "Gesellschaft & Bildung",
           "category_slug": "gesellschaft-bildung",
-          "question": "Stellt die Kommune selbst oder über Partner, z.B. Freifunk, WLAN-Hotspots zur Verfügung?",
+          "question": "Stellt die Kommune selbst oder über Kooperationen, z.B. Freifunk, WLAN-Hotspots zur Verfügung?",
           "type": "scale",
           "scale_levels": [
             {
@@ -2565,7 +2565,7 @@
           "number": 82,
           "category": "Bürgernutzung",
           "category_slug": "buergernutzung",
-          "question": "Wie gut gelingt es der Kommune, verschiedene Bevölkerungsgruppen (Senioren, Menschen mit Behinderung, bildungsferne Schichten) an digitalen Services zu beteiligen?",
+          "question": "Wie gut gelingt es der Kommune, verschiedene Bevölkerungsgruppen (ältere Menschen, Menschen mit Behinderung, bildungsferne Schichten) an digitalen Services zu beteiligen?",
           "type": "scale",
           "scale_levels": [
             {
@@ -2597,7 +2597,7 @@
           "number": 83,
           "category": "Bürgernutzung",
           "category_slug": "buergernutzung",
-          "question": "Wie systematisch sammelt und berücksichtigt die Kommune Bürgerfeedback zur Weiterentwicklung ihrer digitalen Services?",
+          "question": "Wie systematisch sammelt und berücksichtigt die Kommune Feedback aus der Bevölkerung zur Weiterentwicklung ihrer digitalen Services?",
           "type": "scale",
           "scale_levels": [
             {
@@ -2618,7 +2618,7 @@
             },
             {
               "level": "4",
-              "description": "Kontinuierlicher Dialog mit Bürgern, Co-Creation-Ansätze und messbare Optimierungen basierend auf Nutzerfeedback"
+              "description": "Kontinuierlicher Dialog mit Bevölkerung, Co-Creation-Ansätze und messbare Optimierungen basierend auf Nutzendenfeedback"
             }
           ],
           "options": [],
@@ -2723,9 +2723,9 @@
           "scale_levels": [],
           "options": [
             "Gemeinsame Projekte",
-            "Praktikantenprogramme",
+            "Praktikumsprogramme",
             "Beratungsverträge",
-            "Gastwissenschaftler",
+            "Gastwissenschaftler*inen",
             "keine formale Zusammenarbeit"
           ],
           "comment": null
